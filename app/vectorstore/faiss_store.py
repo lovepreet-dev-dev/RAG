@@ -14,16 +14,16 @@ Usage:
 from __future__ import annotations
 
 import json
-import logging
 import os
 from pathlib import Path
 from typing import Any, Optional
 
 from langchain_core.documents import Document
 
+from app.utils.logging import get_logger
 from app.vectorstore.base import BaseVectorStore
 
-logger = logging.getLogger(__name__)
+logger = get_logger(__name__)
 
 
 class FAISSVectorStore(BaseVectorStore):
